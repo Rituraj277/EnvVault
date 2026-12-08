@@ -1,0 +1,32 @@
+{
+  "name": "@envvault/client",
+  "version": "4.0.0",
+  "description": "Read environment-scoped secrets from a self-hosted EnvVault instance",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.js"
+    }
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "license": "Apache-2.0",
+  "author": "Rituraj Shah",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Rituraj277/EnvVault.git",
+    "directory": "sdk/javascript"
+  },
+  "private": true
+}
