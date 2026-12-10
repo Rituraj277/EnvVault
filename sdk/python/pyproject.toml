@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "envvault-client"
+version = "4.0.0"
+description = "Environment-scoped read-only client for self-hosted EnvVault"
+requires-python = ">=3.10"
+readme = "README.md"
+license = {file = "LICENSE"}
+authors = [{name = "Rituraj Shah"}]
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/Rituraj277/EnvVault"
+
+[tool.setuptools.packages.find]
+include = ["envvault*"]
